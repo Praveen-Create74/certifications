@@ -50,3 +50,46 @@ Through this specialized IBM program, I mastered a diverse toolkit of industrial
 *   OpenAI ChatGPT Enterprise
 *   Advanced JSON and Markdown template structuring for context isolation.
 
+---
+
+# IBM Python for Data Science, AI & Development
+
+This section documents my programming foundations, data structures, and algorithmic implementations from the **Python for Data Science, AI & Development** certification offered by **IBM** via **Coursera**. 
+
+This curriculum focuses on mastering Python fundamentals, working with complex data architectures, manipulating data with libraries like Pandas and NumPy, and interacting with external systems via APIs and web scraping.
+
+## 🏆 Performance & Certification Details
+
+*   **Official Verification:** [View My IBM Python Certificate](https://coursera.org/share/f9cabdff935d513dc551a24354d780f7)
+*   **Overall Assessment Score:** **83.25%**
+*   **Performance Highlight:** Successfully completed comprehensive coding labs, data manipulation challenges, and programmatic logic quizzes within the IBM learning environment.
+
+## 🎓 Technical Competencies Developed
+
+Through this hands-on IBM development program, I built a strong engineering foundation in Python:
+
+### 1. Python Programming Foundations
+*   **Data Structures & Types:** Deep understanding of Python expressions, variables, and built-in data architectures including Strings, Lists, Tuples, Dictionaries, and Sets.
+*   **Logic & Control Flow:** Engineering clean execution paths using conditional branching (`if-elif-else`), loops (`for`, `while`), and robust exception handling (`try-except`).
+*   **Functional Programming & OOP:** Writing reusable, modular code with custom functions, local/global scope management, and foundational Object-Oriented Programming (classes and objects).
+
+### 2. Data Working & Libraries
+*   **File I/O Handling:** Programmatically reading, parsing, and writing data files (TXT, CSV) using native Python methods.
+*   **Pandas & NumPy:** Utilizing NumPy for multi-dimensional array operations and Pandas for structural DataFrame analysis, filtering, and data manipulation.
+
+### 3. Web Architecture & Data Retrieval
+*   **API Interactions:** Making HTTP requests to interact with REST APIs, handling JSON payloads, and parsing external data streams.
+*   **Web Scraping:** Extracting unstructured HTML data from live web pages using parsing libraries to compile clean datasets.
+
+## 📂 Course Modules Completed
+
+*   **Module 1: Python Basics**  
+    Types, expressions, variables, and string operations.
+*   **Module 2: Python Data Structures**  
+    Lists, Tuples, Sets, and Dictionaries.
+*   **Module 3: Python Programming Fundamentals**  
+    Conditions, Loops, Functions, Objects, and Classes.
+*   **Module 4: Working with Data in Python**  
+    Reading/writing files, loading and analyzing datasets with Pandas and NumPy.
+*   **Module 5: APIs and Data Collection**  
+    Simple APIs, HTTP requests, and introductory web scraping.
